@@ -12,6 +12,8 @@ new Route("/signup", "signup", "/pages/auth/signup.html",[], "/js/auth/signup.js
 new Route("/menus", "menus", "/pages/menus.html",[], "/js/auth/menus.js"), 
 new Route("/detail-menu", "detail-menu", "/pages/detail-menus.html",[], "/js/menus.js"),
 new Route("/commande", "commande", "/pages/commande.html", [], "js/menus.js"),
+new Route("/user", "user", "/pages/user.html", [], "js/user.js"),
+
 ];
 
 
