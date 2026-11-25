@@ -1,10 +1,85 @@
+<div  class=" p-4 ">
+<a id="btnFilters" class="btn btn-secondary " href="#">filtres</a>
+</div>
 
+<div class="w-3  p-4 d-none" id="filters">
+  <h3>liste de filtre</h3>
+  <label for="rangeBubble" class="form-label">Prix max</label>
+<div id="form-range"  class="form-range" data-bs-bubble>
+  <input type="range" class="form-range-input" min="0" max="100" value="60" id="rangeBubble">
+</div>
+  <h6>interval de prix en euro</h6>
+ <div >
+    <input type="number" id="prix-min" class="form-control w-2" />
+    <label class="form-label" for="prix-min">Min</label>
+  </div>
+<div>
+    <input type="number" id="prix-max" class="form-control" />
+    <label class="form-label" for="prix-max">Max</label>
+  </div>
+  <table>
+    <ul>
+      <h6 >Thème</h6>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success" checked />
+      <label for="checksuccess">voir tout</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+    </ul>
+  </table>
+<table>
+    <ul>
+      <h6 > Régime</h6>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success" checked />
+      <label for="checksuccess">voir tout</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success" />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+      <li  class="form-field">
+      <input type="checkbox" id="checksuccess" class="check theme-success"  />
+      <label for="checksuccess">Example success checkbox</label>
+      </li>
+    </ul>
+  </table>
+
+  <div >
+    <input type="number" id="prix-min" class="form-control w-2" />
+    <label class="form-label" for="prix-min">nombre de personne</label>
+  </div>
+</div>
 
 <!-- Carousel wrapper -->
+
+
 <section class="d-flex justify-content-around p-4 row row-cols-1 row-cols-md-3 g-4">
 <div class="card" style="width: 18rem;">
   <img src="/fondHerosScene.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
     <h5 class="card-title">Menu budget</h5>
     <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
      <p>à partir de 10 personnes<br/> 16€/pers</p>
