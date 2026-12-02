@@ -1,0 +1,27 @@
+name: app
+
+type: php:8.2
+
+build:
+    flavor: none
+
+# Static websites usually don't require many resources. See
+# https://fixed.docs.upsun.com/create-apps/flexible-resources.html
+# for more information
+size: XS
+resources:
+    base_memory: 64
+    memory_ratio: 128
+
+disk: 1024
+
+web:
+    commands:
+        start: sleep
+    locations:
+        "/":
+            root: "public"
+            index:
+                - "index.html"
+            scripts: false
+            expires: 10m
