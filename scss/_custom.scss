@@ -13,3 +13,8 @@ $font-family-serif: "inria Serif", !default;
 @import "../node_modules/bootstrap/scss/bootstrap";
 
 // Then add additional custom code here
+
+h1 {
+  background-color: #0477e9;
+  font-family: $font-family-sans-serif;
+}

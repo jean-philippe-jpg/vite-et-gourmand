@@ -1,4 +1,4 @@
-<form class="w-75 p-4 m-auto">
+<form class="lg:w-25 p-4 m-auto sm:w-100 " >
   <div data-mdb-input-init class="form-outline mb-4">
     <input type="text" id="form1Example1" class="form-control" />
     <label class="form-label" for="form1Example1"  >Nom</label>
@@ -42,18 +42,23 @@
     <label class="form-label" for="nb-personnes" >Nombre de personnes, prix/pers inclus</label>
     <p>remise de 10% pour 5 personnes suplementaire</p>
   </div>
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="text" id="nb-personnes" class="form-control" />
+    <label class="form-label" for="nb-personnes" >total TTC</label>
+  </div>
 
 
-  <div>
-    <h5>menus commandés</h5>
-    <ul id="list-menus">
-      <li>menu 1</li>
+  <div >
+    <h5>choix menus</h5>
+    <ul id="liste-menus">
+      <li >menu 1</li>
       <li>menu 2</li>
       <li>menu 3</li>
       </ul>
-      <button type="button" class="btn btn-secondary mb-2">Ajouter un menu</button>
+      
   </div>
 
   <!-- Submit button -->
-  <button data-mdb-ripple-init type="submit" class="btn btn-primary btn-block">Commander</button>
+ <!-- <button data-mdb-ripple-init type="submit" class="btn btn-primary btn-block">Suivant</button> -->
+ <a href="detail_commande" class="btn btn-primary">Suivant</a>
 </form>

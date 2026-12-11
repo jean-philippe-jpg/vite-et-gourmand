@@ -1,15 +1,6 @@
- let inputFilters = document.getElementById('filters');
-  let bntFilters = document.getElementById('btnFilters');
+const btn = document.getElementById("filtre");
+const filtre = document.getElementById("filters");
 
-  
- inputFilterss.addEventListener('click', () => {
-
-   alert('test de chargement');
- });
-
- const element = document.getElementById('form-range')
-element.dataset.bsBubble = 'true'
-bootstrap.Range.getOrCreateInstance(element).update()
-
-   
-  
+btn.addEventListener("click", () => {
+  filtre.classList.toggle("cache");
+});

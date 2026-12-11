@@ -5,6 +5,41 @@
  * Copyright 2011-2025 The Bootstrap Authors
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
  */
+  .cache {
+
+    display: none;
+  }
+   #filters {
+
+       background: #000;
+   }
+
+    
+
+   @media(max-width: 500px){
+
+      #filters{
+
+        width: 100%;
+      }
+   }
+
+   @media(min-width: 500px){
+
+      #filters{
+
+        width: 50%;
+      }
+   }
+
+   @media(min-width: 501px){
+
+      #filters{
+
+        width: 40%;
+      }
+   }
+  
 :root,
 [data-bs-theme=light] {
   --bs-blue: #0d6efd;
